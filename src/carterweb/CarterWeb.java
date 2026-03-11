@@ -22,7 +22,7 @@ public class CarterWeb {
         usuario.setTelefone("11 98907-3224");
         usuario.setSenha("ferrari"); 
         
-        usuario.adicionarCompra(usuario);
+        usuario.adicionarUsuario(usuario);
         System.out.println("Usuário cadastrado com sucesso");
         
         cartoesSalvos cartao = new cartoesSalvos();

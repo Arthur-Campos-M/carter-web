@@ -24,7 +24,7 @@ public class usuario {
         listaUsuarios = new ArrayList();
     }
     
-    public void adicionarCompra(usuario cp){
+    public void adicionarUsuario(usuario cp){
         listaUsuarios.add(cp);
     }
     
